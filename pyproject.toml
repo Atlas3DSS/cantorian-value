@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cantorian-value"
+version = "0.1.0"
+description = "Bound the value of separating cases before buying more information."
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+py-modules = ["cantorian_value"]
